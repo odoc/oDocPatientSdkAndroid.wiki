@@ -66,8 +66,8 @@
 	```Java
      odocPatientSdk.setPhoneNumber(“71XXXXXXX”);
      odocPatientSdk.setFirstName(“Kasun”);
-     odocPatientSdk.setLastName(“Ahmed”);
-     odocPatientSdk.setJsonData(“If available”);
+     odocPatientSdk.setLastName(“Chinthaka”);
+     odocPatientSdk.setJsonData(“{}”);
 	```
 * Open oDoc app
 	```Java
